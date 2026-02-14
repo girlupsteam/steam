@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Girl Up STEAM - Tecnologia para Meninas</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  background-color: #fff5f9;
+  color: #5a3d5c;
+  font-weight: bold;
+}
+
+/* MENU LATERAL */
+.sidebar {
+  width: 180px;
+  height: 100vh;
+  background-color: #f8c8dc;
+  padding: 20px;
+  position: fixed;
+}
+
+.sidebar h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #7a4e6d;
+  font-size: 22px;
+  font-family: 'Pacifico', cursive;
+}
+
+.sidebar button {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: none;
+  border-radius: 25px;
+  background-color: white;
+  color: #d46a92;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 14px;
+}
+
+.sidebar button:hover {
+  background-color: #ffe3ef;
+}
+
+/* CONTEÚDO */
+.content {
+  margin-left: 200px;
+  width: 100%;
+}
+
+section {
+  display: none;
+  padding: 60px 40px;
+  animation: fadeIn 0.4s ease-in-out;
+  min-height: 100vh;
+}
+
+.active {
+  display: block;
+}
+
+/* HOME */
+#home {
+  background-image: url("imagen/IMG_20260213_161720_119 (1).webp");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  color: white;
+}
+
+#home::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.home-text {
+  position: relative;
+  z-index: 2;
+  max-width: 600px;
+  margin-top: 150px;
+}
+
+/* HISTÓRIA */
+#historia {
+  background-image: url("imagen/13aa94d6b8761f300cab0975660b1460.jpg");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  color: white;
+}
+
+#historia::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+}
+
+#historia h1,
+#historia p,
+#historia a {
+  position: relative;
+  z-index: 2;
+}
+
+/* FORMULÁRIO */
+#formulario {
+  background:
+    linear-gradient(rgba(248,200,220,0.85), rgba(221, 194, 205, 0.85)),
+    url("imagen/IMG-20260213-WA0086.jpg") center/cover no-repeat;
+  color: white;
+  position: relative;
+  text-align: center;
+  padding: 60px 20px;
+  border-radius: 15px;
+}
+
+#formulario h1,
+#formulario p,
+#formulario a {
+  position: relative;
+  z-index: 2;
+  max-width: 500px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* BOTÃO FORMULÁRIO */
+.enviar {
+  background-color: #f8c8dc;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 20px;
+}
+
+.enviar:hover {
+  background-color: #f4a9c8;
+}
+
+/* BOTÃO LINK HISTÓRIA */
+.botao-historia {
+  display: inline-block;
+  margin-top: 15px;
+  background-color: #f8c8dc;
+  padding: 10px 20px;
+  border-radius: 25px;
+  color: #5a3d5c;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.botao-historia:hover {
+  background-color: #f4a9c8;
+  color: white;
+}
+
+/* REDES SOCIAIS */
+#redes {
+  background:
+    linear-gradient(rgba(248,200,220,0.85), rgba(221, 194, 205, 0.85));
+  text-align: center;
+  padding: 80px 20px;
+  color: #5a3d5c;
+  border-radius: 15px;
+}
+
+#redes h1 {
+  margin-bottom: 20px;
+}
+
+#redes a {
+  display: inline-block;
+  margin: 15px;
+  padding: 15px 25px;
+  background-color: #f8c8dc;
+  color: #5a3d5c;
+  font-weight: bold;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+#redes a:hover {
+  background-color: #f4a9c8;
+  color: white;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateX(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* COOKIES */
+#cookieConsent {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: rgba(244, 169, 200, 0.95);
+  color: #5a3d5c;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+  z-index: 1000;
+}
+
+#cookieConsent button {
+  background-color: #ffffff;
+  color: #d46a92;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-left: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="sidebar">
+  <h2>Girl Up STEAM</h2>
+  <button onclick="mostrarSecao('home')">Início</button>
+  <button onclick="mostrarSecao('historia')">História</button>
+  <button onclick="mostrarSecao('formulario')">Formulário</button>
+  <button onclick="mostrarSecao('redes')">Redes Sociais</button>
+</div>
+
+<div class="content">
+
+><!-- HOME -->
+<section id="home" class="active">
+  <div class="home-text">
+    <h1>Bem-vinda ao Girl Up STEAM!</h1>
+    <p>É uma grande alegria ter você aqui e ver seu interesse pelo projeto <strong>Girl Up STEAM</strong>, um espaço criado especialmente para meninas que querem explorar o universo da tecnologia, inovação e criatividade.</p>
+    <p>Aqui, você terá a oportunidade de aprender habilidades de programação, design, robótica, ciências e muito mais, enquanto se conecta com outras meninas que compartilham a mesma paixão pelo conhecimento e pelo crescimento pessoal.</p>
+    <p>Nosso objetivo é que você se sinta empoderada, confiante e preparada para enfrentar desafios, criar soluções inovadoras e transformar suas ideias em realidade. Ao participar, você poderá desenvolver projetos incríveis, descobrir novas possibilidades e explorar carreiras em tecnologia que talvez você nunca imaginou.</p>
+    <p>Se você sonha em criar, programar, inovar e fazer a diferença no mundo, este projeto é feito especialmente para você. Junte-se a nós e descubra que, quando meninas têm acesso às ferramentas e ao conhecimento certo, elas não apenas alcançam seu potencial máximo, mas também inspiram toda a comunidade a crescer junto.</p>
+  </div>
+</section>
+
+
+<!-- HISTÓRIA -->
+<section id="historia">
+  <div class="historia-conteudo">
+    <h1>História da Girl Up Brasil</h1>
+    <p>
+      A <strong>Girl Up Brasil</strong> é um movimento que treina, inspira e conecta meninas 
+      para que sejam líderes e ativistas pela igualdade de gênero. Como parte da Girl Up, 
+      a Girl Up Brasil já apoiou mais de 150 clubes de meninas em mais de 20 estados, 
+      equipando-as para liderarem centenas de ações e projetos, da publicação de um livro 
+      de contos feministas à construção de dezenas de projetos de lei sobre dignidade menstrual.
+    </p>
+    <p>
+      Poderosas e destemidas, meninas transformam suas comunidades quando têm à disposição 
+      ferramentas para exercerem seu pleno potencial. 
+      Porque quando meninas voam, todo mundo voa! 
+    </p>
+    <a href="https://girlup.org/pt/brasil" target="_blank" class="botao-historia">
+      Saiba mais sobre a Girl Up Brasil
+    </a>
+  </div>
+</section>
+
+<!-- FORMULÁRIO DIRETO -->
+<section id="formulario">
+  <h1>Inscreva-se!</h1>
+  <p>Quer fazer parte do Girl Up STEAM? Clique no botão abaixo para preencher nosso formulário oficial e começar sua jornada na tecnologia!</p>
+  <a href="https://forms.gle/ufJCCNR5ve9gdk5k9" target="_blank">
+    <button class="enviar">Preencher Formulário</button>
+  </a>
+</section>
+
+<!-- REDES SOCIAIS -->
+<section id="redes">
+  <h1>Nos siga nas Redes Sociais!</h1>
+  <p>Conecte-se com a gente e acompanhe nossas novidades, ações e inspirações.</p>
+  <a href="https://www.instagram.com/girlsupsteam?igsh=b29qMDljc2ptc2x0" target="_blank">Instagram</a>
+  <a href="https://www.linkedin.com/company/girlupbrasil/" target="_blank">LinkedIn</a>
+</section>
+
+<!-- COOKIES -->
+<div id="cookieConsent">
+  Este site utiliza cookies para melhorar sua experiência.
+  <button onclick="aceitarCookies()">Aceitar</button>
+</div>
+
+<script>
+function mostrarSecao(secaoId) {
+  const secoes = document.querySelectorAll("section");
+  secoes.forEach(secao => secao.classList.remove("active"));
+  document.getElementById(secaoId).classList.add("active");
+}
+
+function aceitarCookies() {
+  document.getElementById("cookieConsent").style.display = "none";
+  localStorage.setItem("cookiesAceitos", "true");
+}
+
+window.onload = function () {
+  if (localStorage.getItem("cookiesAceitos") === "true") {
+    document.getElementById("cookieConsent").style.display = "none";
+  }
+};
+</script>
+
+</body>
+</html>
+
+
+
